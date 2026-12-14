@@ -9,7 +9,7 @@ st.set_page_config(page_title="BBC News Classifier", page_icon="📰", layout="c
 
 @st.cache_resource
 def load_artifacts():
-    return joblib.load("models/model.pkl"), joblib.load("models/vectorizer.pkl")
+       return joblib.load("model.pkl"), joblib.load("vectorizer.pkl")
 
 
 model, vectorizer = load_artifacts()
